@@ -1,11 +1,11 @@
-Welcome to the JettyGroovyProcrun wiki!
+= Welcome to the JettyGroovyProcrun wiki!
 
-= What is it about
-
-
+== What is it about
 
 
-= How to achieve it
+
+
+== How to achieve it
 
 * use Groovy as the base implementation language
 * use Groovies GroovyServlet as the means of implementing functionality and solving the problem of updating functionality
