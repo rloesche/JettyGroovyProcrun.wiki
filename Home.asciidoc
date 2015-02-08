@@ -1,0 +1,14 @@
+Welcome to the JettyGroovyProcrun wiki!
+
+= What is it about
+
+As an Admin i want to make services on a machine available as an 
+
+= How to achieve it
+
+* use Groovy as the base implementation language
+* use Groovy GroovyServlet as the means of implementing functionality and solving the problem of updating functionality
+* use embedded Jetty as the transport provider
+* use Groovies http-builder as 
+
+
