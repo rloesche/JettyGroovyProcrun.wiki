@@ -17,5 +17,8 @@ I have a bunch of Groovy scripts running on a number of windows machines doing s
 ** to update the servlets ( GroovyServlet watches for changes )
 * use embedded Jetty as the transport provider
 * use Groovies http-builder as the client
+* use Procrun to start embedded Jetty as a win32 service
+
+
 
 
