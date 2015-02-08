@@ -2,7 +2,8 @@ Welcome to the JettyGroovyProcrun wiki!
 
 = What is it about
 
-As an Admin i want to make services on a machine available as an 
+
+
 
 = How to achieve it
 
