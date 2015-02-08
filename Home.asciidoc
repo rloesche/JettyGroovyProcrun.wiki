@@ -1,15 +1,21 @@
-= Welcome to the JettyGroovyProcrun wiki!
+= Welcome JettyGroovyProcrun wiki!
 
-== What is it about
+Have you ever tried to get Jetty, Groovy and Procrun to work on Windows? It's not really difficult. But still, it has taken me some days to get the trio to run.
+
+== Why
+
+I have a bunch of Groovy scripts running on a number of windows machines doing some administrative work. Think of cleaning up logs, starting and stopping windows services and deploying Java webapplications. To orchestrate these kind of activities a central controller is needed that communicates with the partners.
+
+== What
 
 
-
-
-== How to achieve it
+== How
 
 * use Groovy as the base implementation language
-* use Groovies GroovyServlet as the means of implementing functionality and solving the problem of updating functionality
+* use Groovies GroovyServlet
+** to implement functionality
+** to update the servlets ( GroovyServlet watches for changes )
 * use embedded Jetty as the transport provider
-* use Groovies http-builder as 
+* use Groovies http-builder as the client
 
 
